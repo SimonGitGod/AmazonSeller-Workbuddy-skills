@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 打包产物（由 package_skill.py 生成，不入库）
+*.zip
+
+# 业务数据：绝不入库（成本表、交易明细、广告报表、汇率）
+*.xlsx
+*.xls
+*.csv
+*.pdf
+
+# 生成结果
+*_每日盈亏明细.xlsx
+*_每日盈亏报告.html
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
