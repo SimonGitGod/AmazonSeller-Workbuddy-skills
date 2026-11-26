@@ -1,0 +1,51 @@
+{
+  "profile": "my-category",
+  "label": "换成品类的中文名（给人看的）",
+  "category": ["Amazon 小类英文名", "中文叫法"],
+  "extends": "generic",
+
+  "_comment_form_axis": "★最重要。问自己：买家怎么区分这个品类里的不同款？名字可以是 安装方式/放置方式/开合方式/结构/款式。位置词（如 dashboard、sink、bathroom）不要放 words，只能进 context 或写成 phrases。",
+  "form_axis": {
+    "name": "形态轴名称",
+    "words": {
+      "单词1": "形态值A",
+      "单词2": "形态值B"
+    },
+    "phrases": {
+      "形态值C": ["多词短语 1", "多词短语 2"]
+    },
+    "aliases": {
+      "中文别名": "形态值A"
+    }
+  },
+
+  "_comment_context": "场景词：搜这个词的人会在句子里带哪些场景词。一个都不出现 → 相关性封顶 3 分。",
+  "context": ["场景词1", "场景词2"],
+
+  "_comment_qualifier": "限定词：本品能用但流量会偏的限定（车型/尺寸/型号）。不否决，只降级为观察。",
+  "qualifier": {
+    "label": "限定词类型",
+    "words": []
+  },
+
+  "_comment_exclude": "跨品类：一看就不是这个品类，直接出局。判据：本品能不能用？不能用才放这里。",
+  "exclude": [],
+
+  "_comment_accessory": "配件耗材：售后流量不是新品流量。",
+  "accessory": ["replacement", "refill"],
+
+  "_comment_feature": "功能错配：本品没有这个功能。",
+  "feature_mismatch": [],
+
+  "_comment_color": "本品没有的颜色。走 generic 默认即可，通常不用改。",
+  "color": [],
+
+  "_comment_trademark": "他人商标/认证词 → G2 一票否决 + 进否定清单。竞品品牌名请写到 brands.txt，不要写这里。",
+  "trademark_block": [],
+
+  "_comment_device": "兼容性设备名：不否决，只加风险分。",
+  "device_mark": [],
+
+  "_comment_thresholds": "可选：按类目覆盖脚本 CFG 里的阈值。窄类目把 g3_min_same_form 和 monopoly_reviews 调低。",
+  "thresholds": {}
+}

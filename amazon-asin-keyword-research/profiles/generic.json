@@ -1,0 +1,44 @@
+{
+  "profile": "generic",
+  "label": "通用（不限类目，只保留跨类目通用的排除项）",
+  "_note": "这是默认档。没有类目词表，形态轴为空 —— 只靠词根 + 语境词判相关性，适合先跑一遍看看数据长什么样。",
+  "form_axis": {
+    "name": "形态",
+    "words": {},
+    "phrases": {},
+    "aliases": {}
+  },
+  "context": [],
+  "qualifier": {
+    "label": "限定词",
+    "words": []
+  },
+  "exclude": [],
+  "accessory": [
+    "replacement",
+    "refill",
+    "spare",
+    "repair",
+    "spare part"
+  ],
+  "feature_mismatch": [],
+  "color": [
+    "pink",
+    "red",
+    "rose",
+    "gold",
+    "golden",
+    "purple",
+    "green",
+    "brown",
+    "beige",
+    "orange",
+    "yellow"
+  ],
+  "trademark_block": [],
+  "device_mark": [],
+  "thresholds": {},
+  "category": [
+    "（任意小类，用通用档）"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "profile": "kitchen-sink-organizer",
+  "label": "厨房水槽收纳（台面式 / 槽内 / 水龙头挂 / 壁挂 / 槽下）",
+  "extends": "generic",
+  "_note": "非车载示例档：用来验证同一套闸门能直接换品类跑。形态轴 = 放置方式。",
+  "form_axis": {
+    "name": "放置方式",
+    "_note": "sink / faucet 这类『位置词』不要放进 words —— 几乎每个水槽收纳都写 sink，放进去会把整类词判成安装冲突。只能作为短语（in sink / over faucet）出现。",
+    "words": {
+      "countertop": "countertop",
+      "counter": "countertop",
+      "wall": "wall",
+      "hanging": "wall"
+    },
+    "phrases": {
+      "over-faucet": [
+        "over faucet",
+        "faucet mount",
+        "faucet mounted"
+      ],
+      "in-sink": [
+        "in sink",
+        "inside sink"
+      ],
+      "under-sink": [
+        "under sink",
+        "under the sink"
+      ],
+      "wall": [
+        "wall mount",
+        "wall mounted",
+        "adhesive hook"
+      ]
+    },
+    "aliases": {
+      "台面": "countertop",
+      "台面式": "countertop",
+      "槽内": "in-sink",
+      "水槽内": "in-sink",
+      "水龙头": "over-faucet",
+      "龙头挂": "over-faucet",
+      "壁挂": "wall",
+      "挂墙": "wall",
+      "槽下": "under-sink"
+    }
+  },
+  "context": [
+    "kitchen",
+    "sink",
+    "dish",
+    "sponge",
+    "countertop",
+    "faucet",
+    "counter"
+  ],
+  "qualifier": {
+    "label": "尺寸/材质限定词",
+    "words": [
+      "stainless",
+      "ceramic",
+      "granite",
+      "farmhouse",
+      "undermount",
+      "drop-in",
+      "double",
+      "single"
+    ]
+  },
+  "exclude": [
+    "bathroom",
+    "shower",
+    "toilet",
+    "laundry",
+    "garage",
+    "garden",
+    "outdoor",
+    "camping",
+    "desk",
+    "office",
+    "car",
+    "vehicle",
+    "rv",
+    "boat",
+    "pet",
+    "aquarium"
+  ],
+  "feature_mismatch": [
+    "electric",
+    "heated",
+    "uv",
+    "automatic",
+    "smart",
+    "bluetooth",
+    "usb",
+    "charging"
+  ],
+  "trademark_block": [],
+  "device_mark": [],
+  "thresholds": {
+    "g3_min_same_form": 5,
+    "g3_kill_same_form": 2,
+    "monopoly_reviews": 3000,
+    "monopoly_price_ratio": 0.7
+  },
+  "category": [
+    "Sink Caddies",
+    "Kitchen Sink Organizers",
+    "水槽收纳",
+    "sink caddy"
+  ]
+}
