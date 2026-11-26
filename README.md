@@ -11,8 +11,8 @@
 ## 安装
 
 ```bash
-git clone https://github.com/SimonGitGod/workbuddy-skills.git
-cd workbuddy-skills
+git clone https://github.com/SimonGitGod/AmazonSeller-Workbuddy-skills.git
+cd AmazonSeller-Workbuddy-skills
 ```
 
 把需要的技能目录复制到 WorkBuddy 的技能目录：
